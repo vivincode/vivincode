@@ -15,6 +15,6 @@ contact me 😛
 
 * LinkedIn: https://www.linkedin.com/in/vivin31122008/?skipRedirect=true
 
-* Email: vivinmurugesanvivin@gmail.com
+* Email: vivinmurugesan1@gmail.com
 
 
